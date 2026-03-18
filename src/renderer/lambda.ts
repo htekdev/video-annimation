@@ -49,6 +49,12 @@ export const COMPOSITIONS = {
     durationInFrames: 720,
     fps: 60,
   },
+  NeonWaterLogo: {
+    id: 'NeonWaterLogo',
+    defaultOutput: 'out/neon-water-logo.mp4',
+    durationInFrames: 720,
+    fps: 60,
+  },
 } as const;
 
 export type CompositionId = keyof typeof COMPOSITIONS;

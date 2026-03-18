@@ -5,6 +5,7 @@ import { ParticleShowcase } from './compositions/ParticleShowcase/ParticleShowca
 import { RemotionShowcase } from './compositions/RemotionShowcase/RemotionShowcase';
 import { ThreeShowcase } from './compositions/ThreeShowcase';
 import { CinematicLogo } from './compositions/CinematicLogo';
+import { NeonWaterLogo } from './compositions/NeonWaterLogo';
 
 export const Root: React.FC = () => {
   return (
@@ -44,6 +45,14 @@ export const Root: React.FC = () => {
       <Composition
         id="CinematicLogo"
         component={CinematicLogo}
+        durationInFrames={720}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="NeonWaterLogo"
+        component={NeonWaterLogo}
         durationInFrames={720}
         fps={60}
         width={1920}
