@@ -37,6 +37,12 @@ export const COMPOSITIONS = {
     durationInFrames: 1800,
     fps: 60,
   },
+  ThreeShowcase: {
+    id: 'ThreeShowcase',
+    defaultOutput: 'out/three-showcase.mp4',
+    durationInFrames: 1500,
+    fps: 60,
+  },
 } as const;
 
 export type CompositionId = keyof typeof COMPOSITIONS;

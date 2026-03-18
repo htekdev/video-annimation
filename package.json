@@ -17,13 +17,18 @@
     "render:all": "tsx src/renderer/render-all.ts"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
     "@remotion/bundler": "4.0.429",
     "@remotion/cli": "4.0.429",
     "@remotion/lambda": "4.0.429",
     "@remotion/renderer": "4.0.429",
+    "@remotion/three": "^4.0.429",
+    "@types/three": "^0.183.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.429"
+    "remotion": "4.0.429",
+    "three": "^0.183.2"
   },
   "devDependencies": {
     "@remotion/eslint-config": "4.0.429",

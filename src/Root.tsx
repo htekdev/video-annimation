@@ -3,6 +3,7 @@ import { Composition } from 'remotion';
 import { SocialIntro } from './compositions/SocialIntro';
 import { ParticleShowcase } from './compositions/ParticleShowcase/ParticleShowcase';
 import { RemotionShowcase } from './compositions/RemotionShowcase/RemotionShowcase';
+import { ThreeShowcase } from './compositions/ThreeShowcase';
 
 export const Root: React.FC = () => {
   return (
@@ -27,6 +28,14 @@ export const Root: React.FC = () => {
         id="RemotionShowcase"
         component={RemotionShowcase}
         durationInFrames={1800}
+        fps={60}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ThreeShowcase"
+        component={ThreeShowcase}
+        durationInFrames={1500}
         fps={60}
         width={1920}
         height={1080}
