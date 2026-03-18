@@ -1,0 +1,1 @@
+export { CinematicLogo } from './CinematicLogo';

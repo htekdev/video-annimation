@@ -43,6 +43,12 @@ export const COMPOSITIONS = {
     durationInFrames: 1500,
     fps: 60,
   },
+  CinematicLogo: {
+    id: 'CinematicLogo',
+    defaultOutput: 'out/cinematic-logo.mp4',
+    durationInFrames: 720,
+    fps: 60,
+  },
 } as const;
 
 export type CompositionId = keyof typeof COMPOSITIONS;
